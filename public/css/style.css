@@ -1,0 +1,30 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+header {
+  background: #0057b7;
+  color: white;
+  padding: 15px;
+}
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+.hero {
+  padding: 40px;
+  background: #e6f2ff;
+  text-align: center;
+}
+.statistik {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+.statistik .item {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+}
