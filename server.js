@@ -1,4 +1,4 @@
-const express = require('express');
+﻿const express = require('express');
 const path = require('path');
 const app = express();
 
@@ -26,5 +26,11 @@ app.get('/kontak', (req, res) => {
   res.sendFile(path.join(__dirname, 'views/kontak.html'));
 });
 
-const PORT = 3000;
+// Gunakan PORT dari environment (wajib di platform deploy)
+const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+
+// optional: simple 404
+app.use((req, res) => {
+  res.status(404).send('404 Not Found');
+});
